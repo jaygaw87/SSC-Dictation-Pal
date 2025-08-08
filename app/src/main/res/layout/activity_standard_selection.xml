@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".ui.StandardSelectionActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Your Standard"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="5"
+        android:useDefaultMargins="true">
+
+        <!-- Buttons for Standards 1-10 will be created programmatically in the activity -->
+        <!-- Or you can define them here if you prefer -->
+        <Button android:id="@+id/button_std_1" android:text="Std 1"/>
+        <Button android:id="@+id/button_std_2" android:text="Std 2"/>
+        <Button android:id="@+id/button_std_3" android:text="Std 3"/>
+        <Button android:id="@+id/button_std_4" android:text="Std 4"/>
+        <Button android:id="@+id/button_std_5" android:text="Std 5"/>
+        <Button android:id="@+id/button_std_6" android:text="Std 6"/>
+        <Button android:id="@+id/button_std_7" android:text="Std 7"/>
+        <Button android:id="@+id/button_std_8" android:text="Std 8"/>
+        <Button android:id="@+id/button_std_9" android:text="Std 9"/>
+        <Button android:id="@+id/button_std_10" android:text="Std 10"/>
+
+    </GridLayout>
+
+</LinearLayout>
